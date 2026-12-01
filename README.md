@@ -1,46 +1,100 @@
-# 💻 Tech Stack & Herramientas
-
-Mi repertorio de tecnologías clave
-
----
+# Germán Álvarez Chermanne
 
 <div align="center">
-    
-<a href="https://learn.microsoft.com/es-es/dotnet/csharp/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="C#" width="40" height="40"/></a>
-<a href="https://isocpp.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" height="40"/></a>
-<a href="https://www.python.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/></a>
-<a href="https://learn.microsoft.com/powershell/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/powershell/powershell-original.svg" alt="PowerShell" width="40" height="40"/></a>
-<a href="https://www.gnu.org/software/bash/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bash/bash-original.svg" alt="Bash/Shell" width="40" height="40"/></a>
-<a href="https://www.w3.org/html/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="40" height="40"/></a>
-<a href="https://www.w3schools.com/css/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="40" height="40"/></a>
-<a href="https://dotnet.microsoft.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original.svg" alt=".NET" width="40" height="40"/></a>
-<a href="https://www.apache.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/apache/apache-original-wordmark.svg" alt="Apache" width="40" height="40"/></a>
-<a href="https://aws.amazon.com" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" width="40" height="40"/></a>
-<a href="https://azure.microsoft.com/en-us/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original.svg" alt="Azure" width="40" height="40"/></a>
-<a href="https://cloud.google.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/googlecloud/googlecloud-original.svg" alt="Google Cloud" width="40" height="40"/></a>
-<a href="https://www.cloudflare.com/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cloudflare/cloudflare-original.svg" alt="Cloudflare" width="40" height="40"/></a>
-<a href="https://www.mysql.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="40" height="40"/></a>
-<a href="https://www.microsoft.com/sql-server" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="SQL Server" width="40" height="40"/></a>
-<a href="https://mariadb.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mariadb/mariadb-original-wordmark.svg" alt="MariaDB" width="40" height="40"/></a>
-<a href="https://www.notion.so/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/notion/notion-original.svg" alt="Notion" width="40" height="40"/></a>
-<a href="https://www.canva.com/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" alt="Canva" width="40" height="40"/></a>
-<a href="https://www.gimp.org/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gimp/gimp-original.svg" alt="GIMP" width="40" height="40"/></a>
+
+[![IT System Engineer](https://img.shields.io/badge/IT_System_Engineer-Advanced_Consultant-202124?style=for-the-badge&logo=aerospike&logoColor=white)](https://www.linkedin.com/in/germ%C3%A1n-%C3%A1lvarez-chermanne/)
+[![Aerospace & Defense](https://img.shields.io/badge/Aerospace_%26_Defense-AKKODIS_TECHNOLOGIES-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)](https://www.akkodis.com/)
+[![Location](https://img.shields.io/badge/Puerto_Santa_María-Cádiz,_ES-34A853?style=for-the-badge&logo=googlemaps&logoColor=white)](https://www.google.com/maps/search/Puerto+de+Santa+Maria+Cádiz)
 
 </div>
 
----
+Soy **IT System Engineer y Advanced Consultant** en el sector **Aerospace & Defense**, con interés en sistemas, automatización, desarrollo de software, infraestructura cloud y herramientas de productividad.
 
-## 🔗 Conéctate Conmigo (Socials)
+Este perfil reúne proyectos personales y herramientas técnicas con las que experimento, aprendo y construyo soluciones prácticas.
 
-<p align="center">
-    <a href="https://www.linkedin.com/in/germ%C3%A1n-%C3%A1lvarez-chermanne/" target="_blank">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="40" height="40"/>
-    </a>
-    <a href="https://stackoverflow.com/users/26895761/germ%c3%a1n-%c3%81lvarez-chermanne" target="_blank">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/stackoverflow/stackoverflow-original.svg" alt="Stack Overflow" width="40" height="40"/>
-    </a>
-    <a href="mailto:germanalvarez534@gmail.com">
-        <img src="https://raw.githubusercontent.com/Walk-in-the-Woods/walk-in-the-woods.github.io/master/assets/images/icons/envelope.svg" alt="Email" width="40" height="40"/>
-    </a>
-</p>
+<br>
+
+## 🚀 Proyecto destacado
+
+### [Antigravity Workspace Launcher](https://github.com/galvche/Workbench)
+
+Extensión para **Visual Studio Code** que permite guardar, organizar y abrir espacios de trabajo desde una interfaz visual inspirada en Google Antigravity.
+
+- Lanzador visual y barra lateral.
+- Apertura en ventana actual o nueva.
+- Integración con el menú contextual del Explorer.
+- Tema visual oscuro incluido.
+- Configuración compartida y script de instalación local.
+- 20 pruebas unitarias automatizadas.
+
+```text
+VS Code 1.85+  |  JavaScript  |  Node.js Test Runner  |  Webviews  |  PowerShell
+```
+
+<br>
+
+## 🧭 Portfolio y enlaces
+
+<div align="center">
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-202124?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sites.google.com/view/germanalvarezchermanne/portfolio)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/germ%C3%A1n-%C3%A1lvarez-chermanne/)
+[![Credly](https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://credly.com/users/german-alvarez-chermanne)
+[![Google Developer](https://img.shields.io/badge/Google_Developer-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://developers.google.com/profile/u/german-alvarez-chermanne)
+[![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white)](https://stackoverflow.com/users/26895761/germ%c3%a1n-%c3%81lvarez-chermanne)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:germanalvarez534@gmail.com)
+
+</div>
+
+<br>
+
+## 🛠️ Tecnologías
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=c,cpp,cs,python,javascript,html,css,powershell,bash,dotnet&theme=dark" alt="Lenguajes y plataformas"/>
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=aws,azure,gcp,cloudflare,mysql,mongodb,git,github,vscode&theme=dark" alt="Cloud, datos y herramientas"/>
+
+</div>
+
+<br>
+
+## 📦 Otros proyectos
+
+| Proyecto | Descripción | Tecnologías |
+|---|---|---|
+| [**NetTool-IP**](https://github.com/galvche/NetTool-IP) | Herramienta pública orientada a estudiantes de Informática. | Aplicación de escritorio |
+| [**Scan3D**](https://github.com/galvche/Scan3D) | Proyecto relacionado con escaneo y visualización 3D. | JavaScript |
+| [**EDICTO**](https://github.com/galvche/EDICTO) | Sitio web desarrollado como proyecto independiente. | HTML |
+| [**Youloader**](https://github.com/galvche/Youloader) | Versión propia inspirada en herramientas P2P clásicas. | HTML |
+
+<br>
+
+## 📊 Actividad
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=galvche&show_icons=true&hide_border=true&title_color=8AB4F8&icon_color=34A853&text_color=DADCE0&bg_color=202124&rank_icon=github&locale=es">
+  <img src="https://github-readme-stats.vercel.app/api?username=galvche&show_icons=true&hide_border=true&title_color=202124&icon_color=34A853&text_color=202124&bg_color=FFFFFF&rank_icon=github&locale=es" alt="Estadísticas de GitHub"/>
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=galvche&layout=compact&hide_border=true&title_color=8AB4F8&text_color=DADCE0&bg_color=202124&locale=es">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=galvche&layout=compact&hide_border=true&title_color=202124&text_color=202124&bg_color=FFFFFF&locale=es" alt="Lenguajes principales"/>
+</picture>
+
+</div>
+
+<br>
+
+<div align="center">
+
+**Construyendo herramientas útiles, aprendiendo continuamente y aplicando tecnología a problemas reales.**
+
+<img src="https://komarev.com/ghpvc/?username=galvche&style=for-the-badge&color=202124&label=VISITANTES" alt="Contador de visitas"/>
+
+</div>
