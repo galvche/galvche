@@ -1,20 +1,21 @@
-# Germán Álvarez Chermanne
+<div align="center">
+  <img src="./assets/profile-banner.gif" alt="Germán Álvarez Chermanne — IT System Engineer" width="100%" />
+</div>
 
 <div align="center">
 
-[![IT System Engineer](https://img.shields.io/badge/IT_System_Engineer-Advanced_Consultant-202124?style=for-the-badge&logo=aerospike&logoColor=white)](https://www.linkedin.com/in/germ%C3%A1n-%C3%A1lvarez-chermanne/)
-[![Aerospace & Defense](https://img.shields.io/badge/Aerospace_%26_Defense-AKKODIS_TECHNOLOGIES-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)](https://www.akkodis.com/)
-[![Location](https://img.shields.io/badge/Puerto_Santa_María-Cádiz,_ES-34A853?style=for-the-badge&logo=googlemaps&logoColor=white)](https://www.google.com/maps/search/Puerto+de+Santa+Maria+Cádiz)
+![Role](https://img.shields.io/badge/ROLE-IT_SYSTEM_ENGINEER-202124?style=flat-square&logo=aerospike&logoColor=white)
+![Consultant](https://img.shields.io/badge/LEVEL-ADVANCED_CONSULTANT-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Sector](https://img.shields.io/badge/SECTOR-AEROSPACE_%26_DEFENSE-34A853?style=flat-square&logo=rocket&logoColor=white)
+![Location](https://img.shields.io/badge/LOCATION-CÁDIZ%2C_ES-EA4335?style=flat-square&logo=googlemaps&logoColor=white)
 
 </div>
 
-Soy **IT System Engineer y Advanced Consultant** en el sector **Aerospace & Defense**, con interés en sistemas, automatización, desarrollo de software, infraestructura cloud y herramientas de productividad.
-
-Este perfil reúne proyectos personales y herramientas técnicas con las que experimento, aprendo y construyo soluciones prácticas.
+Soy **IT System Engineer y Advanced Consultant** especializado en entornos tecnológicos complejos dentro del sector **Aerospace & Defense**. Trabajo en la intersección entre sistemas, automatización, desarrollo de software, infraestructura cloud y productividad técnica.
 
 <br>
 
-## 🚀 Proyecto destacado
+## Proyecto destacado
 
 ### [Antigravity Workspace Launcher](https://github.com/galvche/Workbench)
 
@@ -33,7 +34,7 @@ VS Code 1.85+  |  JavaScript  |  Node.js Test Runner  |  Webviews  |  PowerShell
 
 <br>
 
-## 🧭 Portfolio y enlaces
+## Portfolio y enlaces
 
 <div align="center">
 
@@ -48,7 +49,7 @@ VS Code 1.85+  |  JavaScript  |  Node.js Test Runner  |  Webviews  |  PowerShell
 
 <br>
 
-## 🛠️ Tecnologías
+## Tecnologías
 
 <div align="center">
 
@@ -62,7 +63,7 @@ VS Code 1.85+  |  JavaScript  |  Node.js Test Runner  |  Webviews  |  PowerShell
 
 <br>
 
-## 📦 Otros proyectos
+## Otros proyectos
 
 | Proyecto | Descripción | Tecnologías |
 |---|---|---|
@@ -73,7 +74,7 @@ VS Code 1.85+  |  JavaScript  |  Node.js Test Runner  |  Webviews  |  PowerShell
 
 <br>
 
-## 📊 Actividad
+## Actividad
 
 <div align="center">
 
