@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Antigravity Workspace Launcher</title>
+  <desc id="desc">Visual Visual Studio Code workspace launcher</desc>
+  <defs><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8ab4f8" stroke-opacity=".05"/></pattern></defs>
+  <rect width="1200" height="300" rx="16" fill="#18191c"/>
+  <rect width="1200" height="300" rx="16" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="298" rx="15" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
+  <rect x="42" y="42" width="92" height="92" rx="20" fill="#0f1012" stroke="#8ab4f8" stroke-opacity=".35"/>
+  <path d="M62 112h52V70H62Zm14-26 10-18 10 18m-16 8h12" fill="none" stroke="#8ab4f8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="166" y="78" fill="#f8f9fa" font-family="Arial, sans-serif" font-size="28" font-weight="700">ANTIGRAVITY WORKSPACE LAUNCHER</text>
+  <text x="166" y="112" fill="#bdc1c6" font-family="Arial, sans-serif" font-size="17">Visual workspace launcher for Visual Studio Code</text>
+  <text x="166" y="146" fill="#9aa0a6" font-family="Arial, sans-serif" font-size="15">Favorites · sidebar · context menu · visual theme · local installation</text>
+  <g font-family="Arial, sans-serif" font-size="14" font-weight="700">
+    <rect x="166" y="178" width="150" height="38" rx="19" fill="#202124" stroke="#8ab4f8" stroke-opacity=".35"/>
+    <text x="188" y="202" fill="#8ab4f8">JAVASCRIPT</text>
+    <rect x="328" y="178" width="118" height="38" rx="19" fill="#202124" stroke="#8ab4f8" stroke-opacity=".35"/>
+    <text x="350" y="202" fill="#8ab4f8">WEBVIEW</text>
+    <rect x="458" y="178" width="148" height="38" rx="19" fill="#202124" stroke="#34a853" stroke-opacity=".35"/>
+    <text x="480" y="202" fill="#34a853">POWERSHELL</text>
+  </g>
+  <text x="166" y="254" fill="#9aa0a6" font-family="Arial, sans-serif" font-size="15">20 automated unit tests</text>
+</svg>
