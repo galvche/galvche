@@ -1,5 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-label="Technical toolkit">
-  <rect width="1200" height="250" rx="16" fill="#18191c"/>
+  <style>
+    .panel { transition: transform .25s ease, border-color .25s ease, background-color .25s ease; transform-origin: center; }
+    .panel:hover { transform: translateY(-5px) scale(1.008); fill: #1b1d20; stroke: #8ab4f8; stroke-opacity: .45; }
+  </style>
+  <rect class="panel" width="1200" height="250" rx="16" fill="#18191c"/>
   <rect x="1" y="1" width="1198" height="248" rx="15" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
   <g font-family="Arial, sans-serif">
     <text x="42" y="52" fill="#8ab4f8" font-size="14" font-weight="700" letter-spacing="2">LANGUAGES</text>
