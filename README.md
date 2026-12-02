@@ -4,52 +4,49 @@
 
 <div align="center">
 
-![Role](https://img.shields.io/badge/ROLE-IT_SYSTEM_ENGINEER-202124?style=flat-square&logo=aerospike&logoColor=white)
-![Consultant](https://img.shields.io/badge/LEVEL-ADVANCED_CONSULTANT-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![Sector](https://img.shields.io/badge/SECTOR-AEROSPACE_%26_DEFENSE-34A853?style=flat-square&logo=rocket&logoColor=white)
-![Location](https://img.shields.io/badge/LOCATION-CÁDIZ%2C_ES-EA4335?style=flat-square&logo=googlemaps&logoColor=white)
+**IT System Engineer · Advanced Consultant**  
+**Aerospace & Defense · AKKODIS Technologies Spain**
+
+Puerto de Santa María, Cádiz
 
 </div>
 
-Soy **IT System Engineer y Advanced Consultant** especializado en entornos tecnológicos complejos dentro del sector **Aerospace & Defense**. Trabajo en la intersección entre sistemas, automatización, desarrollo de software, infraestructura cloud y productividad técnica.
+<br/>
 
-<br>
+## Perfil
 
-## Proyecto destacado
+Ingeniero de sistemas especializado en entornos tecnológicos complejos, automatización, desarrollo de software e infraestructura cloud. Mi trabajo combina herramientas técnicas, productividad, integración de sistemas y mejora continua dentro del sector Aerospace & Defense.
 
-### [Antigravity Workspace Launcher](https://github.com/galvche/Workbench)
+Este perfil reúne proyectos personales, herramientas y experimentos orientados a resolver problemas reales.
 
-Extensión para **Visual Studio Code** que permite guardar, organizar y abrir espacios de trabajo desde una interfaz visual inspirada en Google Antigravity.
+<br/>
 
-- Lanzador visual y barra lateral.
-- Apertura en ventana actual o nueva.
-- Integración con el menú contextual del Explorer.
-- Tema visual oscuro incluido.
-- Configuración compartida y script de instalación local.
-- 20 pruebas unitarias automatizadas.
+## Proyecto principal
 
-```text
-VS Code 1.85+  |  JavaScript  |  Node.js Test Runner  |  Webviews  |  PowerShell
-```
+<table>
+  <tr>
+    <td width="150" align="center">
+      <img src="./assets/workbench-icon.svg" alt="Antigravity Workspace Launcher" width="96"/>
+    </td>
+    <td>
+      <h3><a href="https://github.com/galvche/Workbench">Antigravity Workspace Launcher</a></h3>
+      Extensión de VS Code para guardar, organizar y abrir espacios de trabajo desde una interfaz visual inspirada en Google Antigravity.
+      <br/><br/>
+      <b>VS Code · JavaScript · Node.js · Webviews · PowerShell</b>
+    </td>
+  </tr>
+</table>
 
-<br>
+- Lanzador visual y barra lateral
+- Apertura en ventana actual o nueva
+- Integración con el menú contextual del Explorer
+- Tema visual oscuro incluido
+- Configuración compartida
+- 20 pruebas unitarias automatizadas
 
-## Portfolio y enlaces
+<br/>
 
-<div align="center">
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-202124?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sites.google.com/view/germanalvarezchermanne/portfolio)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/germ%C3%A1n-%C3%A1lvarez-chermanne/)
-[![Credly](https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://credly.com/users/german-alvarez-chermanne)
-[![Google Developer](https://img.shields.io/badge/Google_Developer-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://developers.google.com/profile/u/german-alvarez-chermanne)
-[![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white)](https://stackoverflow.com/users/26895761/germ%c3%a1n-%c3%81lvarez-chermanne)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:germanalvarez534@gmail.com)
-
-</div>
-
-<br>
-
-## Tecnologías
+## Stack tecnológico
 
 <div align="center">
 
@@ -61,41 +58,49 @@ VS Code 1.85+  |  JavaScript  |  Node.js Test Runner  |  Webviews  |  PowerShell
 
 </div>
 
-<br>
+<br/>
 
-## Otros proyectos
+## Portfolio
 
-| Proyecto | Descripción | Tecnologías |
-|---|---|---|
-| [**NetTool-IP**](https://github.com/galvche/NetTool-IP) | Herramienta pública orientada a estudiantes de Informática. | Aplicación de escritorio |
-| [**Scan3D**](https://github.com/galvche/Scan3D) | Proyecto relacionado con escaneo y visualización 3D. | JavaScript |
-| [**EDICTO**](https://github.com/galvche/EDICTO) | Sitio web desarrollado como proyecto independiente. | HTML |
-| [**Youloader**](https://github.com/galvche/Youloader) | Versión propia inspirada en herramientas P2P clásicas. | HTML |
+<table>
+  <tr>
+    <td><a href="https://github.com/galvche/NetTool-IP"><b>NetTool-IP</b></a></td>
+    <td>Herramienta pública orientada a estudiantes de Informática.</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/galvche/Scan3D"><b>Scan3D</b></a></td>
+    <td>Proyecto de escaneo y visualización 3D.</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/galvche/EDICTO"><b>EDICTO</b></a></td>
+    <td>Proyecto web independiente desarrollado en HTML.</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/galvche/Youloader"><b>Youloader</b></a></td>
+    <td>Versión propia inspirada en herramientas P2P clásicas.</td>
+  </tr>
+</table>
 
-<br>
+<br/>
 
 ## Actividad
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=galvche&show_icons=true&hide_border=true&title_color=8AB4F8&icon_color=34A853&text_color=DADCE0&bg_color=202124&rank_icon=github&locale=es">
-  <img src="https://github-readme-stats.vercel.app/api?username=galvche&show_icons=true&hide_border=true&title_color=202124&icon_color=34A853&text_color=202124&bg_color=FFFFFF&rank_icon=github&locale=es" alt="Estadísticas de GitHub"/>
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=galvche&layout=compact&hide_border=true&title_color=8AB4F8&text_color=DADCE0&bg_color=202124&locale=es">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=galvche&layout=compact&hide_border=true&title_color=202124&text_color=202124&bg_color=FFFFFF&locale=es" alt="Lenguajes principales"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=galvche&show_icons=true&hide_border=true&title_color=8AB4F8&icon_color=34A853&text_color=DADCE0&bg_color=202124&ring_color=4285F4&locale=es">
+  <img src="https://github-readme-stats.vercel.app/api?username=galvche&show_icons=true&hide_border=true&locale=es" alt="Estadísticas de GitHub"/>
 </picture>
 
 </div>
 
-<br>
+<br/>
+
+## Conecta
 
 <div align="center">
 
-**Construyendo herramientas útiles, aprendiendo continuamente y aplicando tecnología a problemas reales.**
-
-<img src="https://komarev.com/ghpvc/?username=galvche&style=for-the-badge&color=202124&label=VISITANTES" alt="Contador de visitas"/>
+| [LinkedIn](https://www.linkedin.com/in/germ%C3%A1n-%C3%A1lvarez-chermanne/) | [Portfolio](https://sites.google.com/view/germanalvarezchermanne/portfolio) | [Credly](https://credly.com/users/german-alvarez-chermanne) | [Google Developer](https://developers.google.com/profile/u/german-alvarez-chermanne) | [Email](mailto:germanalvarez534@gmail.com) |
+|:---:|:---:|:---:|:---:|:---:|
 
 </div>
