@@ -1,13 +1,7 @@
 <div align="center">
-  <img src="./assets/hero.png" width="100%" alt="Fondo de puntos azul oscuro con el símbolo de Antigravity">
+  <img width="1250" height="317" alt="image" src="https://github.com/user-attachments/assets/237e465c-6e1c-4ce9-9bce-1733cd1b747c" />
+
 </div>
-
-<h1 align="center">Germán Álvarez Chermanne</h1>
-
-<p align="center">
-  <strong>IT System Engineer · Advanced Consultant</strong><br>
-  Aerospace &amp; Defense · Cádiz, Spain
-</p>
 
 <p align="center">
   Ingeniero de sistemas en el sector Aerospace &amp; Defense.<br>
@@ -23,16 +17,7 @@
   <a href="mailto:germanalvarez534@gmail.com"><img src="./assets/brands/gmail.svg" width="34" height="34" alt="Email"></a>
 </p>
 
-<br>
-
-<img src="./assets/title-toolkit.svg" width="100%" alt="01 Tecnologías">
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,cs,python,js,html,css,powershell,bash,dotnet&theme=dark" alt="Programming languages and platforms">
-  <br>
-  <img src="https://skillicons.dev/icons?i=aws,azure,gcp,cloudflare,mysql,git,github,vscode,linux&theme=dark" alt="Cloud, data and development tools">
-</p>
-
+<br><img width="1251" height="305" alt="image" src="https://github.com/user-attachments/assets/bf639418-975a-4d40-adc4-6e2a632e2c18" />
 <br>
 
 <img src="./assets/title-projects.svg" width="100%" alt="02 Proyectos">
