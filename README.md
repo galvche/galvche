@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Antigravity-inspired dotted banner">
+  <img src="./assets/hero.png" width="100%" alt="Fondo de puntos azul oscuro con el símbolo de Antigravity">
 </div>
 
 <h1 align="center">Germán Álvarez Chermanne</h1>
@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  Perfil técnico orientado a sistemas y a la mejora de entornos tecnológicos en Aerospace &amp; Defense.<br>
-  Me interesa conectar automatización, desarrollo de software e infraestructura para crear herramientas prácticas.
+  Ingeniero de sistemas en el sector Aerospace &amp; Defense.<br>
+  Interesado en automatización, desarrollo de software e infraestructura cloud para crear herramientas prácticas.
 </p>
 
 <p align="center">
@@ -25,7 +25,7 @@
 
 <br>
 
-<img src="./assets/title-toolkit.svg" width="100%" alt="01 Toolkit">
+<img src="./assets/title-toolkit.svg" width="100%" alt="01 Tecnologías">
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cpp,cs,python,js,html,css,powershell,bash,dotnet&theme=dark" alt="Programming languages and platforms">
@@ -35,7 +35,7 @@
 
 <br>
 
-<img src="./assets/title-projects.svg" width="100%" alt="02 Projects">
+<img src="./assets/title-projects.svg" width="100%" alt="02 Proyectos">
 <img src="./assets/projects.svg" width="100%" alt="NetTool-IP, Scan3D, EDICTO and Youloader">
 
 <p align="center">
