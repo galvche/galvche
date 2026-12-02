@@ -4,7 +4,7 @@
 
 <div align="center">
 
-**IT System Engineer · Advanced Consultant**  
+**IT System Engineer · Advanced Consultant**
 **Aerospace & Defense · AKKODIS Technologies Spain**
 
 Puerto de Santa María, Cádiz
